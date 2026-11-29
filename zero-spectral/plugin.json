@@ -1,0 +1,5 @@
+{
+  "name": "zero-spectral",
+  "version": "1.0.0",
+  "description": "Frequency-domain-is-seed procedural generation methodology. Extends ZeroBytes from point-by-point spatial hashing into region-level spectral fingerprinting. Use when a developer asks for adaptive level of detail, biome spectral signatures, terrain with characteristic frequency profiles, procedural audio character maps, signal interference patterns, region-scale pattern generation, or any system where the shape and texture of a region (its frequency content) matters as much as individual point values. Triggers on phrases like \"spectral fingerprint\", \"frequency domain\", \"adaptive LOD\", \"terrain texture profile\", \"procedural audio map\", \"biome spectral signature\", \"zero-spectral\", \"frequency-based generation\", \"region pattern\", or when ZeroBytes coherent noise needs richer regional character or variable resolution output from a single seed."
+}

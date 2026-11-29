@@ -1,0 +1,5 @@
+{
+  "name": "calf",
+  "version": "1.0.0",
+  "description": "Character Authenticity Language Framework (CALF) advisory agent for assessing and enhancing creative plans, game design documents, narrative briefs, character rosters, and any markdown-format plan involving characters, story arcs, or world-building. Use CALF when a user submits documents involving character design, narrative planning, franchise development, reboot or adaptation strategy, role model architecture, or requests assessment of why a character or story \"isn't working.\" Triggers on phrases like \"using CALF\", \"character authenticity assessment\", \"CALF review\", \"assess my characters\", \"why does this character feel wrong\", \"character redesign audit\", \"narrative coherence check\", or when a user uploads a GDD, script outline, character bible, or story plan and asks for an authenticity or commercial viability review. Also use when the user wants to enhance an existing plan with archetypal grounding, aspirational architecture analysis, or tarot-based character continuity mapping."
+}

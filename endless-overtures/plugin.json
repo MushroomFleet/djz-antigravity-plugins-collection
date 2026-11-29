@@ -1,0 +1,5 @@
+{
+  "name": "endless-overtures",
+  "version": "1.0.0",
+  "description": "Generate a semantically named markdown artifact full of ready-to-paste Gemini Lyria 3.1 music prompts that invent an \"endless\" phantom catalogue for a chosen classical composer \u2014 works that never existed, catalogued into the thousands, as if the composer's output continued in a future that never happened. Use this skill whenever the user says \"use the endless-overtures skill\", or asks to invent, imagine, or generate fictional / never-written pieces, nocturnes, pr\u00e9ludes, \u00e9tudes, sonatas, movements, or symphonies in the style of a specific classical artist (Chopin, Debussy, Satie, Liszt, Bach, Rachmaninoff, and so on) as Lyria or Lyria 3.1 music-generation prompts. Also trigger when the user names a classical composer and wants AI music prompts, an alternate-history catalogue, or \"pieces that never were\" in that composer's voice, even if they don't say the skill name. Targets one composer per run and outputs the catalogue as a markdown file."
+}

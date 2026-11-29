@@ -1,0 +1,5 @@
+{
+  "name": "continuance-update",
+  "version": "1.0.0",
+  "description": "Read, create or update CONTINUANCE.md - a Past/Present/Future checkpoint at a repository root that answers \"where does this project stand, and what happens next\". It has TWO jobs and both trigger it. ANSWERING - whenever the user asks where we are, what is left, what is outstanding, what was being worked on, what state something is in, or to be caught up on a repository: consult CONTINUANCE.md and report from it rather than re-reading the codebase. RECORDING - whenever the user asks to update the continuance, save or write a checkpoint, record or capture the current state, note where things stand before stopping, or resume from a previous session; at the end of a working session; and before a release. Also use when a project has a seamless-continuance.md, progress.md, STATUS.md, NOTES.md or similar hand-maintained state file that should be superseded by the formal structure."
+}

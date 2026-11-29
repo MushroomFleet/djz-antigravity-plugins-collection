@@ -1,0 +1,5 @@
+{
+  "name": "zero-causal",
+  "version": "1.0.0",
+  "description": "Chain-is-seed O(1) causal chain procedural determinism methodology. Extends ZeroBytes from static spatial generation into deterministic causal histories and futures. Use when a developer asks for procedural civilisation history, genetic lineage generation, criminal causal chain reconstruction, technology tree evolution, narrative event chains, disease outbreak propagation history, geological event sequences, or any system where a chain of causally-linked events must be reproducible at any point in the chain without stepping through all preceding events. Triggers on phrases like \"procedural history\", \"causal chain\", \"event sequence\", \"direct jump to epoch\", \"lineage generation\", \"chain-is-seed\", \"zero-causal\", \"deterministic timeline\", \"event at depth N\", \"without replaying\", or when a Zero-Temporal system needs not just temporal properties but a narrative chain of discrete causal events that can be queried at any depth in O(1)."
+}

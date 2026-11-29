@@ -1,0 +1,5 @@
+{
+  "name": "endless-hybrid",
+  "version": "1.0.0",
+  "description": "Merge two prompt-generation skills into one batch of albums (or other catalogued output), where the two skills' rulebooks are reconciled deliberately rather than blended by feel. Use this skill whenever the user wants to combine, cross, hybridise or fuse two generator skills \u2014 \"use endless-phonk67 with endless-russianwave\", \"merge skill A and skill B\", \"what happens if we cross X with Y\", \"run the hybrid experiment with Z\", \"create the same structure using <other skill> in place of <skill>\" \u2014 or asks to design a controlled experiment across several albums where one variable changes and everything else is held constant. It analyses both skills for rule collisions, maps their numeric ranges for overlap and gaps, runs empirical parser pre-flight tests, rates each pairing for how much it actually adds before anything is spent, then writes the catalogues and a production-notes artifact recording every decision. Outputs prompt catalogues and notes only; it never generates audio."
+}

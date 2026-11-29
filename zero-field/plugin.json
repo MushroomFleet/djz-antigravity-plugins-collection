@@ -1,0 +1,5 @@
+{
+  "name": "zero-field",
+  "version": "1.0.0",
+  "description": "Space-is-seed continuous influence field methodology. Extends ZeroBytes from discrete entity properties into continuous scalar and vector fields that exist independently of any entity set. Use when a developer asks for mana or magic intensity maps, disease or pollution spread without simulation, gravity or mass distribution fields, faction territory as a continuous function, heat or radiation zones, signal strength maps, predator pressure fields, or any system where a spatially continuous influence exists across the world and entities are derived from the field (not the other way round). Triggers on phrases like \"influence field\", \"continuous field\", \"territory map\", \"mana density\", \"radiation zone\", \"field-first\", \"entity-free\", \"signal strength map\", \"zero-field\", \"spawn from field peaks\", \"no entity enumeration\", or when a ZeroBytes system needs a property that permeates space rather than residing at discrete entity positions."
+}

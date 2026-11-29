@@ -1,0 +1,5 @@
+{
+  "name": "johnsons-vibe-check",
+  "version": "1.0.0",
+  "description": "Assess any narrative or media subject \u2014 a lorebook, story chapter, character concept or roster, screenplay, film, show, franchise, or a subject being discussed in the conversation \u2014 by reconstructing its ENCODED AUDIENCE: who the work was built for, read from the work itself rather than stated intent. Produces a detailed diagnostic report (Q0 intent gate, three-question audience sweep, real-vs-phantom lock, durability/rehabilitation prediction) written to a semantically named markdown artifact. Use whenever the user says \"use johnsons-vibe-check\", \"vibe check this\", \"who is this for\", \"assess this lorebook/chapter/character/film\", \"will this land/endure/age well\", or \"who do they think the audience is\", or wants an audience-targeting, demographic,  reception, or durability read of any creative work \u2014 even if they don't name the skill. Also use when workshopping a character or franchise and the live question is who it's aimed at, or why it might be rejected, rehabilitated, or forgotten."
+}

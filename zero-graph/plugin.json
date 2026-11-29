@@ -1,0 +1,5 @@
+{
+  "name": "zero-graph",
+  "version": "1.0.0",
+  "description": "Topology-is-seed procedural graph generation methodology. Extends ZeroBytes and Zero-Quadratic from point and pair properties into complete node-edge graph structures generated deterministically from a region coordinate. Use when a developer asks for procedural dungeon wing layouts, settlement road networks, quest dependency graphs, neural-style connection diagrams, cave system topologies, river delta branching, faction alliance webs, subway or trade network layouts, or any system where a graph structure (nodes + edges) must be generated deterministically without storing an adjacency list or node registry. Triggers on phrases like \"procedural graph\", \"deterministic topology\", \"dungeon layout graph\", \"road network generation\", \"quest dependency structure\", \"connection diagram\", \"node-edge generation\", \"zero-graph\", \"topology from seed\", or when a Zero-Quadratic system needs to also generate the node set itself, not just edge properties between pre-existing nodes."
+}

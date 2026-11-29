@@ -1,0 +1,5 @@
+{
+  "name": "tailtee-logfile",
+  "version": "1.0.0",
+  "description": "The TailTee-LogFile Method \u2014 a live-debugging methodology where Claude Code starts a long-running dev process (typically `npm run tauri dev`, but also any dev server, watcher, or build daemon) piped through `tee` to a numbered logfile, then runs a tight observe-decide-act loop until clean tail is reached within a declared scope. Use whenever the user asks to \"use tailtee\", \"tailtee-logfile\", \"tail and tee\", \"tail-tee method\", \"logfileN\" or \"logfile7\" style requests, \"watch the stream\", \"live debug this\", or asks Claude to start a dev process and iterate on errors until it runs cleanly. Also trigger on \"npm tauri dev with logging\", \"pipe to logfile and fix errors\", \"boot the dev server and clean it up\", \"make the tail clean\", \"iterate until clean\", or any request combining a long-running dev/build/watch command with a request to collect signals, remediate, hot-reload or restart, and continue until the stream is quiet. Strongly prefer this skill over ad-hoc \"run the dev server and fix errors\" responses."
+}

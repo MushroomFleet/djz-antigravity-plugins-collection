@@ -1,0 +1,5 @@
+{
+  "name": "rhetorical-reframe",
+  "version": "1.0.0",
+  "description": "Analyse any subject \u2014 article, headline, screenshot, quote, policy, or claim \u2014 for suppressed-relatum reframe rhetoric, the filibuster device that restates one unchanged fact from rotating reference points using only true sentences. Produces an annotated specimen of how the device would be built on that subject, a trace of its rotation, and the counter that breaks it. Use whenever a user says \"use the playbook\", or mentions rhetorical reframe, suppressed relatum, frame-of-reference equivocation, \"speaking for time\", or filibuster technique. Also use when someone hands over a headline, image, or quote and asks what the obfuscated version sounds like, how a spokesperson could talk around it without lying, how to spot it, or how to shut it down \u2014 and when someone asks why a statement felt slippery but checked out, or wants a passage audited for this pattern. Prefer over freehand rhetorical analysis whenever reference-point rotation is the subject."
+}

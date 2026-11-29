@@ -1,0 +1,5 @@
+{
+  "name": "tins",
+  "version": "1.0.0",
+  "description": "creating TINS-compliant README files, generating implementations from TINS READMEs, and validating TINS documentation. Use when users want to build TINS README files from scratch, generate working code from an existing TINS README, validate or improve a TINS README for completeness, or learn the TINS distribution paradigm. Triggers on phrases like \"TINS README\", \"there is no source\", \"create a README for LLM generation\", \"generate code from this README\", \"validate my TINS doc\", or when a user wants to describe software so an AI can build it."
+}

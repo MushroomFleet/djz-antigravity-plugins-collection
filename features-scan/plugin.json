@@ -1,0 +1,5 @@
+{
+  "name": "features-scan",
+  "version": "1.0.0",
+  "description": "Scan a codebase and produce or refresh `Features.md` \u2014 a code-free, portable \"Master Manifest\" of every feature plus the abstracted stack, written so an assistant or person with NO source access can understand, plan around, document, and integrate with the system. Creates `Features.md` in the project root on the first run; reads, re-scans, and updates it in place on later runs. Use this skill whenever the user says \"create the Features.md\", \"update the Features.md\", \"use the features-scan skill\", \"write/refresh the feature manifest\", \"generate the features doc\", or asks for a public feature list, a portable system summary, a marketing/onboarding handoff, or a source-free description of what a project does \u2014 even if they don't name the file exactly. ALWAYS use this skill to produce or maintain a Features.md rather than writing one freehand, because it enforces a security redaction contract (no code, schemas only at integration seams, no version-pinned stack) that a freehand write will violate."
+}

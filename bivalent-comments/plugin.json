@@ -1,0 +1,5 @@
+{
+  "name": "bivalent-comments",
+  "version": "1.0.0",
+  "description": "Generate three short \"bivalent\" comment candidates for posting on articles, videos, or social posts \u2014 comments engineered so that supporters of the source material read them as sincere support and detractors read them as sarcastic ridicule, without the comment itself ever committing to either stance. Use whenever a user provides an article, text excerpt, transcript, video description, headline, tweet, or any piece of published content and asks for comment suggestions, social engagement text, viral comments, reply ideas, karma-farming comments, or comments that \"work for both sides.\" Also trigger on phrases like \"bivalent comment\", \"fence-sitter comment\", \"doublespeak comment\", \"write a comment that both sides upvote\", or when this skill is combined with a video understanding pipeline that produces a description or transcript for commentary. Always use this skill when the user wants comments tuned for bilateral resonance across opposing audiences."
+}

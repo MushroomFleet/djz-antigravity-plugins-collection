@@ -1,0 +1,5 @@
+{
+  "name": "zero-grammar",
+  "version": "1.0.0",
+  "description": "ZeroBytes-seeded deterministic grammar expansion. Makes L-Systems, shape grammars, and graph grammars infinite, parallel, and zero-storage by hashing coordinates to select production rules. Use when ZeroBytes content feels statistically plausible but semantically incoherent \u2014 cities with no urban logic, dungeons that feel random not designed, plants that look identical, quests with no narrative arc. Triggers on \"zero-grammar\", \"deterministic L-system\", \"seeded grammar\", \"authored feel procedurally\", \"infinite grammar expansion\", \"coordinate-seeded production rules\", \"grammar without storing trees\", \"procedural city layout\", \"quest graph generation\", \"building floor plan procgen\", or when a developer says their world \"looks random instead of designed\". The single mechanism that unlocks all grammar types is select_rule(rules, x, y, depth, world_seed) \u2014 position replaces random.choice(). Always use when content needs to feel designed, not merely probable."
+}

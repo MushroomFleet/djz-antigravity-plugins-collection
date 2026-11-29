@@ -1,0 +1,5 @@
+{
+  "name": "zeroai-principles",
+  "version": "1.0.0",
+  "description": "Assess a codebase or implementation plan against the ZeroAI methodology and produce a README_ZAI.md report. Use this skill when a user submits code, a design document, a GDD, an architecture plan, or any implementation artefact and wants to evaluate or align it with ZeroAI principles. Triggers on phrases like \"using ZeroAI principles\", \"ZeroAI assessment\", \"assess against ZeroAI\", \"check ZeroAI compliance\", \"align with ZeroAI\", \"ZeroAI audit\", \"zero data compliance check\", \"human-in-loop review\", or when a user provides a codebase or plan and mentions zero data, no user data, no login, AI-as-infrastructure, or AI-with-human-in-loop development methodology. Always trigger when the user says \"ZeroAI\" in any context involving code or plans."
+}

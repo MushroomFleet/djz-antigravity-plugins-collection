@@ -1,0 +1,5 @@
+{
+  "name": "deploy-chain",
+  "version": "1.0.0",
+  "description": "Record and replay a project's release/deploy procedure as a per-project Deployment.md. Use the INITIALIZE mode when the user has just finished a successful deploy or release and says something like \"set the deploy chain to repeat what we just did\", \"save this as the deploy chain\", \"create the Deployment.md\", or lists the steps they ran (e.g. \"bump the version, commit and push, build with tauri for MSI, cut the release\"). Use the COMPLETE mode when the user says \"complete the deploy-chain\", \"run the deploy chain\", \"do a release\", or \"complete the deploy-chain stopping before cut the release\". Trigger whenever a Deployment.md exists or the user refers to \"the deploy chain\", a release procedure, bumping the version then building/cutting a release, or deploying to Cloudflare/Firebase via the recorded chain. This prevents drift across many projects by following only that project's recorded procedure."
+}

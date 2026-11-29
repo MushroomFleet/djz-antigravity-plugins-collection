@@ -1,0 +1,5 @@
+{
+  "name": "tins-cena",
+  "version": "1.0.0",
+  "description": "Extends TINS planning with CENA challenge loops (\"Are you sure about that?\") \u2014 the four-movement method that took a real $2M training-program plan to a $500 first deliverable without deleting the ambition. Use whenever a user wants to challenge, stress-test, de-bloat, or cost-collapse a plan; asks \"are you sure about that\", \"are we using the latest techniques\", \"reduce costs to the absolute minimum\", \"we seem to have bloated\", \"check the plans are actionable\", or \"what's the cheapest published comparable\"; wants an existence-proof anchor, bottom-up cost re-derivation, padding audit, or actionability audit of any grounding + TINS plan sequence; or says \"TINS-CENA\", \"challenge loop\", \"loop the plans\", or \"fold it in\". Also use when a budget feels assumed rather than derived, when top-down and bottom-up estimates were never compared, or when plan amendments must propagate mechanically across a whole artifact set. Trigger even for a single challenge pass \u2014 the loops are individually valuable."
+}

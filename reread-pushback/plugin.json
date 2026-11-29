@@ -1,0 +1,5 @@
+{
+  "name": "reread-pushback",
+  "version": "1.0.0",
+  "description": "Scan a conversation for \"reread misses\" \u2014 a response engaging with a different version of what was literally written: a word silently swapped, a hedge dropped, scope quietly widened, or an unstated premise inserted. Reports each miss as a substitution, scope-inflation, premise-insertion, or quantifier-drop, marked self-caught, externally-caught, or audit-only \u2014 or reports plainly that none occurred. Use when asked to sanity-check, audit, or reread a conversation for literal fidelity; whether an answer matched the exact question asked; mentions \"reread-pushback,\" misreads, or a response substituting a summary for what was literally said. Sibling skill to laughter-report: recognition only, no rewriting, no motive-guessing."
+}

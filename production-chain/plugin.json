@@ -1,0 +1,5 @@
+{
+  "name": "production-chain",
+  "version": "1.0.0",
+  "description": "Record and replay a project's proven end-to-end production pipeline as a per-project PRODUCTION.md \u2014 the ordered skill chain, or chains, that turn an idea into a finished deliverable, written for machines and readable by humans. Use UPDATE mode when the user says \"update the production.md chain\", asks to record, document, revise or confirm the skill chain, or has just proven a pipeline end to end and wants it captured. Use COMPLETE mode when the user says \"complete the production.md chain\", \"run the production chain\", or asks to advance the current production. Trigger whenever a PRODUCTION.md exists, whenever the user refers to the production chain, the skill chain, the pipeline order, what runs next, or how this project makes one of these \u2014 and whenever a project has many skills that operate in a sequence nobody has written down. Records only what has actually run; never invents a plausible pipeline."
+}

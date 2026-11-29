@@ -1,0 +1,5 @@
+{
+  "name": "agentic-decoupling",
+  "version": "1.0.0",
+  "description": "Assess agentic chat pipelines, AI assistants, and conversational AI systems against the agentic-decoupling design principles (response-first dispatch, pending media queue, Context Sponge, Muse-class continuity) and produce a semantically-named markdown report with a scored review, prioritised recommendations, and ready-to-paste alignment code. Use whenever a user submits a codebase, agent design, function-calling implementation, or chatbot plan and asks how to make it more responsive, more agentic, or less chatbot-like. Triggers on \"agentic decoupling\", \"response-first review\", \"decouple my tools\", \"Muse architecture\", \"Context Sponge\", \"pending media queue\", \"my chatbot freezes during image generation\", \"synchronous tool calls\", \"function calling is blocking my chat\", \"fix the catatonic chatbot\", \"convert blocking tools to async\", or descriptions of an agent going unresponsive during tool calls. Always trigger when the user says \"agentic decoupling\" in any context involving code or agent design."
+}

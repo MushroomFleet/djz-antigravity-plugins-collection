@@ -1,0 +1,16 @@
+{
+  "name": "tins-video",
+  "displayName": "TINS-Video",
+  "version": "0.1.0",
+  "description": "Turn a video into a TINS implementation plan, or compare the video to an existing build and write the next stage action plan.",
+  "author": {
+    "name": "Drift Johnson",
+    "url": "https://github.com/MushroomFleet"
+  },
+  "repository": "https://github.com/MushroomFleet/tins-video",
+  "suggestedPrompts": [
+    "Here's a video, make the TINS plan",
+    "Compare the build to the reference video",
+    "Approved, write the next stage action plan"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "juice-dev",
+  "version": "1.0.0",
+  "description": "Game feel and juice implementation advisor for codebases and development plans. Triggered by \"using Juice-Dev skill\" or \"juice assessment\" or \"game feel analysis\". Analyzes submitted codebases, GDDs, or implementation plans against twelve juice dimensions covering visual feedback (screenshake, particles, squash-stretch, color effects), temporal manipulation (hitstop, slow-motion, input buffering), audio design (layered impacts, variation, synchronization), and haptic feedback. Outputs README_JUICE.md with scored assessment across all dimensions, enhancement suggestions prioritized by impact, and complete actionable task lists with specific parameter values, code patterns, and implementation steps tailored to the target engine/framework. Use when user submits any game code, feedback system, VFX implementation, combat system, UI animation, or game design document and requests juice enhancement or game feel improvement."
+}

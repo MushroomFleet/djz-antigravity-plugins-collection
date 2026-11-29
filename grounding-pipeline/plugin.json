@@ -1,0 +1,5 @@
+{
+  "name": "grounding-pipeline",
+  "version": "1.0.0",
+  "description": "Run the full project pipeline from a [subject]: (1) a detailed \"[subject]-grounding.md\" technical grounding artifact, (2) an execute-verified \"[subject].py\" reference implementation, (3) a build-free \"[subject].jsx\" React component written for TypeScript adaptation, (4) a standalone \"[subject]-demo.html\" interactive showcase, (5) a house-format README.md for the GitHub repo, (6) a \"[subject]-TINS.md\" plan forming the Claude Code handoff contract (Vite/React/TS; web, Tauri desktop, or Cloudflare+Firebase targets), (7) for bigger projects, automatically unfolding the plan into docs/Phase0..N stage documents \u2014 with verification gates and a cross-consistency check. Use whenever the user says \"grounding pipeline\", \"pipeline this\", \"the usual deliverables\", \"the LASED treatment\", or supplies a subject plus a github-repo-url with numbered stages asking for the grounding, python, jsx, demo, readme, tins sequence. Also use for partial runs framed as pipeline stages (\"just stages 1 and 2\", \"only the TINS handoff\")."
+}

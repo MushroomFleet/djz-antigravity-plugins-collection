@@ -1,0 +1,5 @@
+{
+  "name": "zero-quadratic",
+  "version": "1.0.0",
+  "description": "Pair-is-seed O(N\u00b2) relational procedural determinism methodology. Extends zerobytes from point properties to relationship properties. Use when a developer asks for deterministic faction systems, procedural social graphs, trade route generation, NPC relationship networks, ley line or signal propagation networks, political tension maps, or any system where the interaction between two entities must be reproducible without storing a graph or adjacency matrix. Triggers on phrases like \"relational procedural\", \"deterministic relationships\", \"pair-based generation\", \"faction tension\", \"procedural diplomacy\", \"NPC social graph\", \"trade route generation\", \"influence fields\", \"zero-quadratic\", \"emergent relationships\", or when a zerobytes system needs to model how entities affect each other rather than what they are individually. Always use this skill when the user needs to generate properties that exist *between* positions rather than *at* positions."
+}

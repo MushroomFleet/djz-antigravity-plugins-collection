@@ -1,0 +1,5 @@
+{
+  "name": "github-credentials",
+  "version": "1.0.0",
+  "description": "Set or fix the Git identity and GitHub credential helper for a specific repository or a directory tree of repositories. Use whenever the user is hitting push failures because Git is using the wrong GitHub account, juggling multiple GitHub identities (work vs personal, org vs solo), needs to wire a repo to a specific gh CLI user, or wants to set up includeIf conditional includes in ~/.gitconfig for path-based identity routing. Triggers on \"set credentials for this project\", \"fix wrong-user push\", \"route this directory to identity X\", \"git keeps using the wrong email\", \"credential helper override\", \"per-project gitconfig\", \"gh auth git-credential\", and any per-identity gitconfig include file setup. Always use this skill instead of ad-hoc git config commands \u2014 it verifies the target identity with gh auth status first, backs up ~/.gitconfig when touched, and emits the correct file format."
+}
